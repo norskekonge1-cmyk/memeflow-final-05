@@ -1,0 +1,123 @@
+{
+  "schema": "memeflow.final_05.captured_evidence.v1",
+  "state": "CAPTURED_HISTORICAL_NOT_CURRENT",
+  "source_result_sha256": "f740e4b20c688cab11c2e5cb7a882ff78362b3c10918d592c2d7f55e85a271ff",
+  "source_prereg_sha256": "85919dcbe12fcc3f5b9d09664ccafab5dbe2276f8e695aca310abc94f8e22f08",
+  "source_counterflow_amendment_sha256": "a1be3eb251ccfb604b04359764f35bcccc225e424ff5a3d3d2e003d0592c9b04",
+  "source_documented_vault_control_sha256": "f899495ecac013107c421e2e155f5c35a7526c172ff1156d919bad6fcce88114",
+  "evidence_class": "RETROSPECTIVE_MATCHED_SLOT_FEE_OUTCOME_BLIND; NOT prospective, NOT held-out LP performance",
+  "slot": 480989674,
+  "block_timestamp_utc": "2026-12-13T11:23:18Z",
+  "attribution": {
+    "coingecko": "Powered by CoinGecko — https://www.coingecko.com/en/api/",
+    "geckoterminal": "On-chain data provided by GeckoTerminal — https://www.geckoterminal.com",
+    "solana": "Public Solana JSON-RPC getTransaction receipts — https://solana.com/docs/rpc/http/gettransaction"
+  },
+  "fee_formula": "mm_fee_usd = (Swap2Evt.mm_fee / Swap2Evt.amount_in) * pinned_GT_volume_in_usd",
+  "pools": [
+    {
+      "address": "HDhWhQCBrSh9xNWmNtsTi86eWj3yCoEiaRodjgNydo1b",
+      "tx_hash": "AKvAVkfMnRdmUULzaCxeH6SrijsL7JA32jv3VQrTxXuUyM21CrzDTKzyx63dH3qKHxFVfsrqHHaXdBhzjYNSddy",
+      "executed_fill": true,
+      "same_slot_gt_volume_in_usd": "1.63165732552070943276218033213164558798974674084873472",
+      "gt_frame_sha256": "c5650dffb9c9719cb7a705332ecdba624a4d37d298618fe39be44466f61e69b4",
+      "gt_row_canonical_sha256": "9e6b905d8348d4b81d15d587e8a3e77fdea0eb6b857a00521ddfba8c910fad4f",
+      "chain_receipt_sha256": "ab2cb9aa8756035ba906e84f27dd9157102264f2a6ecc424bc6251440c1ebe34",
+      "swap_event": "Swap2Evt",
+      "components": {
+        "mm_fee": 7635,
+        "protocol_fee": 848,
+        "limit_order_fee": 0,
+        "host_fee": 0
+      },
+      "paired_swap_fee": 8483,
+      "amount_in": 28260480,
+      "amount_out": 3409,
+      "lp_side_mm_fee_usd": "0.0004408171297993033564588869983",
+      "documented_vaults": [
+        {
+          "label": "x",
+          "account": "CJvLjLpEp7TcamsHU6QWQ96rfebsBjkDCMRZaazwkkTS",
+          "mint": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+          "delta_raw": -3409
+        },
+        {
+          "label": "y",
+          "account": "3fSjMz2dmdMygF95gP1GYLN4ZZwqF61XcrpByPsUaVFy",
+          "mint": "So11111111111111111111111111111111111111112",
+          "delta_raw": 28260480
+        }
+      ]
+    },
+    {
+      "address": "Hz1EtXTGaFEtAWRgRNpDMFV6vnSZtQUY9UqmdM6vfKSS",
+      "tx_hash": "3PhZomz6S1teBJygdQ2QAD9NK5xYcKSHdbjLNCafEGkkijUxrFsuBdMm4QPknMxts9cgexPBVNjueSRdfPbvwJhK",
+      "executed_fill": true,
+      "same_slot_gt_volume_in_usd": "15.994104179563619503766186402716574678217032252559236231772442615992",
+      "gt_frame_sha256": "32b02238655e3246160099147ea6e38bd287eef417a644d4e8052ebcab40030b",
+      "gt_row_canonical_sha256": "d3242d05a735a219a7600e5623fe54da9a2f23eae242212561b8e4da01f8df19",
+      "chain_receipt_sha256": "82b89b9a935ae3a81f8752ac2ce9fe4d36de15e692981852f31cca53752bb59f",
+      "swap_event": "Swap2Evt",
+      "components": {
+        "mm_fee": 4,
+        "protocol_fee": 0,
+        "limit_order_fee": 0,
+        "host_fee": 0
+      },
+      "paired_swap_fee": 4,
+      "amount_in": 33422,
+      "amount_out": 277019601,
+      "lp_side_mm_fee_usd": "0.001914200727612185925889077422",
+      "documented_vaults": [
+        {
+          "label": "x",
+          "account": "53QtjGY8tueZ3tQVY3kJ8PMF8joP5etj4EQtxPqm647R",
+          "mint": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+          "delta_raw": 33422
+        },
+        {
+          "label": "y",
+          "account": "37X6Cr513nFVMpd1i3nT1mbJMSwaWkcCUd1nGGuH7trQ",
+          "mint": "So11111111111111111111111111111111111111112",
+          "delta_raw": -277019601
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "frozen_free_rule": "select the pool with greater same-slot GT volume_in_usd for its single trade row",
+    "free_pick": "Hz1EtXTGaFEtAWRgRNpDMFV6vnSZtQUY9UqmdM6vfKSS",
+    "frozen_candidate_rule": "select the pool with greater exact LP-side mm_fee_usd for the SAME actual fill; ties are NO_SELECTION_DELTA",
+    "candidate_pick": "Hz1EtXTGaFEtAWRgRNpDMFV6vnSZtQUY9UqmdM6vfKSS",
+    "selection_delta": false,
+    "verdict": "NO_SELECTION_DELTA",
+    "falsifier": "If the free same-slot volume baseline and exact LP-side fee rule select the same pool, this smallest discriminating observation shows NO selection delta. Even a different pick cannot establish net economic edge without later independent slots and costs.",
+    "economic_edge_proven": false,
+    "why_not_economic_proof": "one retrospective slot with gross pool-level fee evidence only; no repeatability, LP position share, impermanent loss or net costs"
+  },
+  "capture_cost": {
+    "request_count": 2,
+    "raw_bytes": 55005,
+    "capture_elapsed_monotonic_seconds": 30.236,
+    "analysis_elapsed_monotonic_seconds": 0.146,
+    "keyless_monetary_api_cost_usd": 0,
+    "human_time_estimate": null
+  },
+  "completion": {
+    "capture_complete": true,
+    "matched_analysis_complete": true,
+    "definition": "capture completion, matched analysis completion and economic proof are different states"
+  },
+  "unknowns": [
+    "individual LP position share",
+    "impermanent loss",
+    "execution and capital costs",
+    "repeatability",
+    "prospective performance",
+    "net profitability"
+  ],
+  "raw_payloads_bundled": false,
+  "provenance_limit": "SHA-256 values bind this derived example to the original private capture; raw payloads are not bundled and are not revalidated by this viewer.",
+  "display_rounding": "CLI rounds USD values for readability; this JSON preserves the captured decimal strings.",
+  "not_current_quote_or_lp_payout": true
+}

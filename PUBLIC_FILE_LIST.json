@@ -1,0 +1,134 @@
+{
+  "schema": "memeflow.final05.file_list.v1",
+  "mission": "MF-TEAM-LEAD-FINAL-05",
+  "self_exclusions": [
+    "PUBLIC_FILE_LIST.json"
+  ],
+  "policy": {
+    "archived_raw_api_responses": false,
+    "derived_historical_swap_rows": 2,
+    "independent_source_proof": true,
+    "live_receipt_bundled": true,
+    "external_mock_cases_unbundled": 57,
+    "offline_default": true,
+    "actual_screenshots": 3,
+    "offline_tests": 24
+  },
+  "payload_files": [
+    {
+      "path": ".env.example",
+      "bytes": 202,
+      "sha256": "b38a9b0f5e632c7a70665961399831cf72ba136cd21fe5e6d88b339f7706886f"
+    },
+    {
+      "path": ".gitattributes",
+      "bytes": 77,
+      "sha256": "c20aac3365948a520941957f76a91782d13c9ec79d6b42e152e5e67e9912fef7"
+    },
+    {
+      "path": "EXPECTED_FRESH_RUN.txt",
+      "bytes": 4836,
+      "sha256": "a157cb2fa6996e43918cf8c726d4bbe8e8c5f41be3d944ee0ba5cdd1e6223c36"
+    },
+    {
+      "path": "README.md",
+      "bytes": 9453,
+      "sha256": "b9e7e0d39b07d5b0c84abd845e00d7bd35ed884bf20dc603cc1c4d89008663f0"
+    },
+    {
+      "path": "docs/REAL_WIF_DECISION.md",
+      "bytes": 1369,
+      "sha256": "b778742fae8f962f441a92cf5451e398858dcfe88cfdb142bf0cb1664533a2be"
+    },
+    {
+      "path": "evidence/LIVE_RUN.json",
+      "bytes": 4158,
+      "sha256": "45db4dd5eb577d070e4ce81ce78648fb314b5650ced2c45b3d472a04dc1f3262"
+    },
+    {
+      "path": "evidence/PUBLIC_SOURCE_PROOF.json",
+      "bytes": 2877,
+      "sha256": "54f7055c576c5b07b8b2ea855f55d9092a2d8fd5861c4a6ffc8cb843e15a0540"
+    },
+    {
+      "path": "evidence/matched_slot.json",
+      "bytes": 5825,
+      "sha256": "1150de1609eb6d5eebe32d821138438be09d586a8f06a0c42cdb99ebac77e2a1"
+    },
+    {
+      "path": "media/CAPTIONS.srt",
+      "bytes": 2838,
+      "sha256": "911da122bf6d8f984f019d2d5c56c387dc4a83bdb5defcf3f71388bee104b70f"
+    },
+    {
+      "path": "media/MemeFlow-Final-05.mp4",
+      "bytes": 8453931,
+      "sha256": "746456ca8b8beb27f8e1f6f75c1ceef6d777aa7fb94eb9e0007dddfee3282829"
+    },
+    {
+      "path": "memeflow.py",
+      "bytes": 22500,
+      "sha256": "08ab7d188d8f740268a6cae1193b9c71ffbaf6482b0c21fab0641c40da021723"
+    },
+    {
+      "path": "product/cg_crosscheck.py",
+      "bytes": 5417,
+      "sha256": "5895847235a96ef21cf49f2b9e6cb1cf8f0650649fdf1de80a6642e5c3812ed1"
+    },
+    {
+      "path": "product/pool_screen.py",
+      "bytes": 5032,
+      "sha256": "fe8c7edb5961b5e9c436133c086ca8485d4a9fe6bec18db872207848864ee387"
+    },
+    {
+      "path": "product/screener_rule.py",
+      "bytes": 5288,
+      "sha256": "3093a54a0025e7e89ca549214c4a82c848051aee091349e8be6b16c4c1ceab11"
+    },
+    {
+      "path": "run.py",
+      "bytes": 9387,
+      "sha256": "bd21e57fab6ae910d05565258802516068bd2bd0378481229ce2b75f9263606e"
+    },
+    {
+      "path": "screenshots/01-inspection-overview.png",
+      "bytes": 265263,
+      "sha256": "b297080776cf7d71b62fb92b1ec0122cb8decbfc84798abfeb17bd1c27299a4e"
+    },
+    {
+      "path": "screenshots/02-solana-coingecko-trace.png",
+      "bytes": 275701,
+      "sha256": "4b2d8c6dc5ccd9cabe485149e5cd7b63a33d76314cc0994f414a0905e2fb6855"
+    },
+    {
+      "path": "screenshots/04-offline-tests.png",
+      "bytes": 64409,
+      "sha256": "cb0cd945930688491bc50c832f97c5b997beee0fbe7cbf0d11af9e1e7b9da1c5"
+    },
+    {
+      "path": "synthetic_controls.json",
+      "bytes": 3468,
+      "sha256": "9c3b62a0eb9b386338784c17566b7d9ba9f0d2cf9f49daa18bd525728ba4c781"
+    },
+    {
+      "path": "synthetic_universe.json",
+      "bytes": 2225,
+      "sha256": "f70855fb6c2c7bcd5d53243abfd29259a6280ce67519c251e5bc56fe5f33d548"
+    },
+    {
+      "path": "test_final.py",
+      "bytes": 4526,
+      "sha256": "d6ccf0f28f4f57de89c0ba1cb4f96eae331a7a453cdd01aaaba1ec7dd13edcd9"
+    },
+    {
+      "path": "test_memeflow.py",
+      "bytes": 12115,
+      "sha256": "78b074305bad1888c72966a04204b446654c486fd345b0a283fe877a72a82e3d"
+    },
+    {
+      "path": "verify_release.py",
+      "bytes": 6544,
+      "sha256": "36907b6ff9b2fdac93f1639ed0c52b7871ac97404fe4fbc09cb2af05b03770ff"
+    }
+  ]
+}

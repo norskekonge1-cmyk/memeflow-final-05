@@ -1,0 +1,2 @@
+# Preserve exact manifest bytes, even when a checkout uses autocrlf.
+* -text

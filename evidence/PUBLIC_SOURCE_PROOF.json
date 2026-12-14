@@ -1,0 +1,70 @@
+{
+  "scope": "INDEPENDENT_PUBLIC_SOURCE_PROOF_NOT_CANDIDATE_EXECUTION",
+  "date": "2026-12-14",
+  "network": "solana",
+  "pool": "EP2ib6dYdEeqD8MfE2ezHCxX3kP3K2eLKkirfPm5eyMx",
+  "base_mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+  "quote_mint": "So11111111111111111111111111111111111111112",
+  "timeout_s": 30,
+  "retries": 0,
+  "cg": {
+    "url": "https://api.coingecko.com/api/v3/simple/token_price/solana?contract_addresses=EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm&vs_currencies=usd&include_last_updated_at=true",
+    "started": "08:17:52.106479Z",
+    "received": "08:18:08.328230Z",
+    "http": 200,
+    "bytes": 94,
+    "sha256": "81fe997e9acd268183216b9f7acb817ba0d96e9215887399e23bacce38a38bce",
+    "usd": 0.114497,
+    "last_updated_at": 1797236274,
+    "timestamp": "08:17:54Z"
+  },
+  "gt": {
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/EP2ib6dYdEeqD8MfE2ezHCxX3kP3K2eLKkirfPm5eyMx",
+    "started": "08:18:08.328390Z",
+    "received": "08:18:26.197922Z",
+    "http": 200,
+    "bytes": 1702,
+    "sha256": "a059f3156f18e395a903e2394cfc0bc482ff80bfaa9def650ef0e49484127aac",
+    "dex": "raydium",
+    "base_token_price_usd": "0.115039604734389097239959915298460776011873042",
+    "reserve_in_usd": "3262234.6696",
+    "volume_usd_h24": "114593.457365387",
+    "pool_fee_percentage": null,
+    "source_price_time": null,
+    "both_mint_ids_match": true
+  },
+  "rpc": {
+    "url": "https://api.mainnet-beta.solana.com",
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "method": "getAccountInfo",
+      "params": [
+        "EP2ib6dYdEeqD8MfE2ezHCxX3kP3K2eLKkirfPm5eyMx",
+        {
+          "encoding": "base64",
+          "commitment": "finalized"
+        }
+      ]
+    },
+    "started": "08:18:26.201061Z",
+    "received": "08:18:48.508502Z",
+    "http": 200,
+    "bytes": 1266,
+    "sha256": "28b06aad99ab5a5de09a2a6fc817894bbe9bb4e120660a4edf141c1a318a2a7c",
+    "slot": 481339954,
+    "slot_blocktime": null,
+    "owner": "675kPX9MHTjS2zt1qfr1NYHuzeLXfQM9H24wFSUt1Mp8",
+    "decoded_bytes": 752,
+    "decoded_sha256": "a0c10126e8a37ffa42cfba80a6706e413a6bddd5cef1a14b0794c96341ac21a0",
+    "WIF_offset": 400,
+    "WSOL_offset": 432
+  },
+  "limits": "Data by CoinGecko API and GeckoTerminal; same public pool/mints confirmed across sources; not synchronized, not exact slot prices, no fill, ranking or profit claim. Fee null is not zero. Independent source evidence, not candidate execution.",
+  "source_body_verification": "All three raw response bodies retained internally and read back hash-equal; raw vendor bodies not included.",
+  "attribution": {
+    "CoinGecko": "Data by CoinGecko API — https://www.coingecko.com/en/api",
+    "GeckoTerminal": "On-chain data provided by GeckoTerminal — https://www.geckoterminal.com",
+    "Solana": "Solana public RPC — https://api.mainnet-beta.solana.com"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "schema": "memeflow.final05.executed_live_receipt.v1",
+  "status": "LIVE_READ_ONLY_OK",
+  "date_utc": "2026-12-14",
+  "command": "python -I -B -X utf8 run.py --live --timeout 30",
+  "request_budget": 3,
+  "retries": 0,
+  "exit_code": 0,
+  "scope": "ACTUAL_EXECUTION_OF_PINNED_FINAL05_CODE",
+  "bundle_sha256": "b67e77ccbd2718b8984bcb8517f4b7004892a75a54c584be123f2f93e69430b2",
+  "files": [
+    {
+      "path": "run.py",
+      "bytes": 9387,
+      "sha256": "bd21e57fab6ae910d05565258802516068bd2bd0378481229ce2b75f9263606e"
+    },
+    {
+      "path": "memeflow.py",
+      "bytes": 22500,
+      "sha256": "08ab7d188d8f740268a6cae1193b9c71ffbaf6482b0c21fab0641c40da021723"
+    },
+    {
+      "path": "product/cg_crosscheck.py",
+      "bytes": 5417,
+      "sha256": "5895847235a96ef21cf49f2b9e6cb1cf8f0650649fdf1de80a6642e5c3812ed1"
+    },
+    {
+      "path": "product/pool_screen.py",
+      "bytes": 5032,
+      "sha256": "fe8c7edb5961b5e9c436133c086ca8485d4a9fe6bec18db872207848864ee387"
+    },
+    {
+      "path": "product/screener_rule.py",
+      "bytes": 5288,
+      "sha256": "3093a54a0025e7e89ca549214c4a82c848051aee091349e8be6b16c4c1ceab11"
+    },
+    {
+      "path": "synthetic_controls.json",
+      "bytes": 3468,
+      "sha256": "9c3b62a0eb9b386338784c17566b7d9ba9f0d2cf9f49daa18bd525728ba4c781"
+    },
+    {
+      "path": "synthetic_universe.json",
+      "bytes": 2225,
+      "sha256": "f70855fb6c2c7bcd5d53243abfd29259a6280ce67519c251e5bc56fe5f33d548"
+    },
+    {
+      "path": "evidence/matched_slot.json",
+      "bytes": 5825,
+      "sha256": "1150de1609eb6d5eebe32d821138438be09d586a8f06a0c42cdb99ebac77e2a1"
+    },
+    {
+      "path": "EXPECTED_FRESH_RUN.txt",
+      "bytes": 4836,
+      "sha256": "a157cb2fa6996e43918cf8c726d4bbe8e8c5f41be3d944ee0ba5cdd1e6223c36"
+    }
+  ],
+  "stdout": "MEMEFLOW FINAL-05 — read-only Solana LP evidence agent\nMODE LIVE-READ-ONLY keyless=true request_budget=3 retries=0 raw_responses_saved=false\nATTRIBUTION Powered by CoinGecko — https://www.coingecko.com/en/api/\nATTRIBUTION On-chain data provided by GeckoTerminal — https://www.geckoterminal.com\nCOINGECKO mint=EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm usd=0.114084 last_updated_at=1797237167 updated_utc=2026-12-14T08:32:47Z received_utc=2026-12-14T08:32:53Z\nGECKOTERMINAL pool=EP2ib6dYdEeqD8MfE2ezHCxX3kP3K2eLKkirfPm5eyMx base_usd=0.114070634519989489364783334574541578361617566 received_utc=2026-12-14T08:32:54Z price_as_of=UNKNOWN\nSOLANA_RPC owner=675kPX9MHTjS2zt1qfr1NYHuzeLXfQM9H24wFSUt1Mp8 executable=false data_bytes=752 slot=481343873 commitment=finalized base_mint=EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm quote_mint=So11111111111111111111111111111111111111112 received_utc=2026-12-14T08:32:54Z slot_time=UNKNOWN\nDECISION LIVE-CURRENT | pool EP2ib6dY...eyMx raydium | verdict=NOT-ELIGIBLE | cg=CORROBORATED/divergence-0.012% | floor=not-accepted | evidence=mint:OBSERVED,pool:OBSERVED,cg:OBSERVED\nPAIR with=NOT-ELIGIBLE without=NOT-ELIGIBLE class_changed=false\nLIMITS sequential refetch; not same-slot prices or an executable quote; no LP-income or better-pool claim. Raw responses are not saved.\nFRESH RUN COMPLETE mode=live-read-only live_status=OK request_budget=3 retries=0 current_quote=false current_selection=NOT_EMITTED economic_edge_proven=false\n",
+  "stderr": "",
+  "observed": {
+    "coingecko_usd": "0.114084",
+    "coingecko_updated_utc": "2026-12-14T08:32:47Z",
+    "gt_price_usd": "0.114070634519989489364783334574541578361617566",
+    "price_as_of": null,
+    "solana_slot": 481343873,
+    "blocktime": null,
+    "commitment": "finalized",
+    "divergence_percent": "0.012",
+    "decision": "NOT-ELIGIBLE",
+    "with_reference": "NOT-ELIGIBLE",
+    "without_reference": "NOT-ELIGIBLE",
+    "class_changed": false,
+    "current_quote": false,
+    "current_selection": "NOT_EMITTED",
+    "economic_edge_proven": false
+  },
+  "limits": "Actual sequential public read-only candidate run, not same-slot price or execution quote, no LP-income or better-pool claim; no raw responses saved. Provider keyless, no retries. CoinGecko source timestamp observed; venue source price time and block time unknown."
+}

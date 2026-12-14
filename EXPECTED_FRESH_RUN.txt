@@ -1,0 +1,31 @@
+MEMEFLOW FINAL-05 — read-only Solana LP evidence agent
+MODE CAPTURED-OFFLINE network_requests=0 current_market_decision=NOT_ATTEMPTED
+ATTRIBUTION Powered by CoinGecko — https://www.coingecko.com/en/api/
+ATTRIBUTION On-chain data provided by GeckoTerminal — https://www.geckoterminal.com
+ATTRIBUTION Public Solana JSON-RPC getTransaction receipts — https://solana.com/docs/rpc/http/gettransaction
+CAPTURED_EVIDENCE slot=480989674 timestamp=2026-12-13T11:23:18Z class=retrospective-matched-slot current_quote=false
+POOL HDhWhQCB fill=EXECUTED volume_usd=1.6316573255 lp_side_mm_fee_usd=0.0004408171
+POOL Hz1EtXTG fill=EXECUTED volume_usd=15.9941041796 lp_side_mm_fee_usd=0.0019142007
+SELECTION free=Hz1EtXTG candidate=Hz1EtXTG verdict=NO_SELECTION_DELTA economic_edge_proven=false
+PROVENANCE source_result_sha256=f740e4b20c688cab11c2e5cb7a882ff78362b3c10918d592c2d7f55e85a271ff raw_payloads_bundled=false
+LIMITS historical gross pool-level fees only; not a quote, LP payout, yield, net profit or better-pool proof.
+SYNTHETIC CONTROL — no CoinGecko/GeckoTerminal observations; not market evidence.
+DECISION SYN-AGREE | pool SYNTHETI...OL-A synthetic-dex | verdict=ELIGIBLE | cg=CORROBORATED/divergence-1.000% | floor=accepted | evidence=fixture:CONSTRUCTED,pool:CONSTRUCTED,cg:CONSTRUCTED
+DECISION SYN-DISAGREE | pool SYNTHETI...OL-A synthetic-dex | verdict=PRICE-DISPUTED | cg=DISAGREEMENT/divergence-20.000% | floor=not-accepted | evidence=fixture:CONSTRUCTED,pool:CONSTRUCTED,cg:CONSTRUCTED
+DECISION SYN-UNINDEXED | pool SYNTHETI...OL-A synthetic-dex | verdict=ELIGIBLE | cg=UNAVAILABLE/unindexed | floor=accepted | evidence=fixture:CONSTRUCTED,pool:CONSTRUCTED,cg:CONSTRUCTED
+DECISION SYN-STALE | pool SYNTHETI...OL-A synthetic-dex | verdict=ELIGIBLE | cg=STALE/stale-reference | floor=accepted | evidence=fixture:CONSTRUCTED,pool:CONSTRUCTED,cg:CONSTRUCTED
+DECISION SYN-FUTURE | pool SYNTHETI...OL-A synthetic-dex | verdict=ELIGIBLE | cg=STALE/future-dated-reference | floor=accepted | evidence=fixture:CONSTRUCTED,pool:CONSTRUCTED,cg:CONSTRUCTED
+DECISION SYN-IMPLAUSIBLE | pool SYNTHETI...OL-A synthetic-dex | verdict=ELIGIBLE | cg=REFERENCE-UNUSABLE/implausible-divergence | floor=accepted | evidence=fixture:CONSTRUCTED,pool:CONSTRUCTED,cg:CONSTRUCTED
+DECISION SYN-LOW-RESERVE | pool SYNTHETI...OL-B synthetic-dex | verdict=NOT-ELIGIBLE | cg=CORROBORATED/divergence-0.000% | floor=not-accepted | evidence=fixture:CONSTRUCTED,pool:CONSTRUCTED,cg:CONSTRUCTED
+LIMITS synthetic mechanics only; no market observation, LP income, yield, recurrence or better-pool claim.
+SYNTHETIC CONTROL — no CoinGecko/GeckoTerminal observations; not market evidence.
+SCREEN DECISION SYN-U-DEEP | pool 11111111...1111 synthetic-dex | verdict=ELIGIBLE | cg=CORROBORATED/divergence-1.000% | floor=accepted | evidence=fixture:CONSTRUCTED,pool:CONSTRUCTED,cg:CONSTRUCTED | field_states={"base_token_price_usd": "usable", "h24_transactions": "usable", "h24_volume_usd": "usable", "pool_age_hours": "usable", "reserve_in_usd": "usable"}
+SCREEN DECISION SYN-U-ACTIVE | pool 22222222...2222 synthetic-dex | verdict=ELIGIBLE | cg=CORROBORATED/divergence-1.000% | floor=accepted | evidence=fixture:CONSTRUCTED,pool:CONSTRUCTED,cg:CONSTRUCTED | field_states={"base_token_price_usd": "usable", "h24_transactions": "usable", "h24_volume_usd": "usable", "pool_age_hours": "usable", "reserve_in_usd": "usable"}
+SCREEN DECISION SYN-U-DORMANT | pool 33333333...3333 synthetic-dex | verdict=NOT-ELIGIBLE | cg=CORROBORATED/divergence-1.000% | floor=not-accepted | evidence=fixture:CONSTRUCTED,pool:CONSTRUCTED,cg:CONSTRUCTED | field_states={"base_token_price_usd": "usable", "h24_transactions": "measured-zero", "h24_volume_usd": "measured-zero", "pool_age_hours": "usable", "reserve_in_usd": "usable"}
+SCREEN SYN-U-BAD-IDENTITY | status=REFUSED_IDENTITY | decision=REFUSED | reason=identity contains characters outside the base58 alphabet | field_states={}
+SCREEN SYN-U-MISSING-VOLUME | status=REFUSED_FIELD | decision=REFUSED | reason=required field(s) missing or unusable: h24_volume_usd | field_states={"base_token_price_usd": "usable", "h24_transactions": "usable", "h24_volume_usd": "missing", "pool_age_hours": "usable", "reserve_in_usd": "usable"}
+SELECTION candidate=SYN-U-DEEP baseline_free_h24_volume=SYN-U-ACTIVE scope=decided-eligible-rows selection_delta=true
+COVERAGE scope=synthetic rows=5 decided=3 unresolved=2 identity_complete=true decision_complete=false missing=0 duplicate=0
+UNIVERSE_SELECTION WITHHELD coverage-incomplete; unresolved or non-unique identities are not zero
+LIMITS selection mechanics and current aggregate coverage only; no LP-income, yield, recurrence, same-window fee share or better-pool claim.
+FRESH RUN COMPLETE mode=captured-offline network_requests=0 historical_selection_delta=false current_selection=NOT_EMITTED

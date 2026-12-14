@@ -1,0 +1,49 @@
+{
+  "schema": "memeflow.public.synthetic_controls.v1",
+  "label": "SYNTHETIC CONTROL — no CoinGecko/GeckoTerminal observations; not market evidence.",
+  "now_epoch": 1800000000,
+  "controls": [
+    {
+      "id": "SYN-AGREE",
+      "pool": {"address": "SYNTHETIC-POOL-A", "dex": "synthetic-dex", "reserve_in_usd": 20000, "h24_volume_usd": 80000, "h24_transactions": 1500, "base_token_price_usd": "1.0", "pool_age_hours": 100},
+      "cg_observation": {"checked": true, "price_usd": 1.01, "updated_at": 1799999970, "note": null},
+      "expected": {"class": "ELIGIBLE", "cg_state": "CORROBORATED", "floor_status": "accepted", "class_changed": false}
+    },
+    {
+      "id": "SYN-DISAGREE",
+      "pool": {"address": "SYNTHETIC-POOL-A", "dex": "synthetic-dex", "reserve_in_usd": 20000, "h24_volume_usd": 80000, "h24_transactions": 1500, "base_token_price_usd": "1.0", "pool_age_hours": 100},
+      "cg_observation": {"checked": true, "price_usd": 1.2, "updated_at": 1799999970, "note": null},
+      "expected": {"class": "PRICE-DISPUTED", "cg_state": "DISAGREEMENT", "floor_status": "not-accepted", "class_changed": true}
+    },
+    {
+      "id": "SYN-UNINDEXED",
+      "pool": {"address": "SYNTHETIC-POOL-A", "dex": "synthetic-dex", "reserve_in_usd": 20000, "h24_volume_usd": 80000, "h24_transactions": 1500, "base_token_price_usd": "1.0", "pool_age_hours": 100},
+      "cg_observation": {"checked": true, "price_usd": null, "updated_at": null, "note": "synthetic empty reference"},
+      "expected": {"class": "ELIGIBLE", "cg_state": "UNAVAILABLE", "floor_status": "accepted", "class_changed": false}
+    },
+    {
+      "id": "SYN-STALE",
+      "pool": {"address": "SYNTHETIC-POOL-A", "dex": "synthetic-dex", "reserve_in_usd": 20000, "h24_volume_usd": 80000, "h24_transactions": 1500, "base_token_price_usd": "1.0", "pool_age_hours": 100},
+      "cg_observation": {"checked": true, "price_usd": 1.0, "updated_at": 1799996399, "note": null},
+      "expected": {"class": "ELIGIBLE", "cg_state": "STALE", "floor_status": "accepted", "class_changed": false}
+    },
+    {
+      "id": "SYN-FUTURE",
+      "pool": {"address": "SYNTHETIC-POOL-A", "dex": "synthetic-dex", "reserve_in_usd": 20000, "h24_volume_usd": 80000, "h24_transactions": 1500, "base_token_price_usd": "1.0", "pool_age_hours": 100},
+      "cg_observation": {"checked": true, "price_usd": 1.0, "updated_at": 1800000600, "note": null},
+      "expected": {"class": "ELIGIBLE", "cg_state": "STALE", "floor_status": "accepted", "class_changed": false}
+    },
+    {
+      "id": "SYN-IMPLAUSIBLE",
+      "pool": {"address": "SYNTHETIC-POOL-A", "dex": "synthetic-dex", "reserve_in_usd": 20000, "h24_volume_usd": 80000, "h24_transactions": 1500, "base_token_price_usd": "1.0", "pool_age_hours": 100},
+      "cg_observation": {"checked": true, "price_usd": 10.0, "updated_at": 1799999970, "note": null},
+      "expected": {"class": "ELIGIBLE", "cg_state": "REFERENCE-UNUSABLE", "floor_status": "accepted", "class_changed": false}
+    },
+    {
+      "id": "SYN-LOW-RESERVE",
+      "pool": {"address": "SYNTHETIC-POOL-B", "dex": "synthetic-dex", "reserve_in_usd": 9999, "h24_volume_usd": 80000, "h24_transactions": 1500, "base_token_price_usd": "1.0", "pool_age_hours": 100},
+      "cg_observation": {"checked": true, "price_usd": 1.0, "updated_at": 1799999970, "note": null},
+      "expected": {"class": "NOT-ELIGIBLE", "cg_state": "CORROBORATED", "floor_status": "not-accepted", "class_changed": false}
+    }
+  ]
+}

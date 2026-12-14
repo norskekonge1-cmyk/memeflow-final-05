@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:15,000
+MemeFlow is a read-only Solana LP evidence screener. It helps choose the next evidence check, using four pool floors and a CoinGecko price cross-check. It never trades or recommends a pool.
+
+2
+00:00:15,000 --> 00:00:33,000
+The public demo runs offline with one Python command. Every control is labeled synthetic: no CoinGecko or GeckoTerminal observations, and no market evidence. No key, wallet, package install, or network request is needed.
+
+3
+00:00:33,000 --> 00:00:50,000
+All four floors must pass: reserve at least ten thousand dollars, twenty-four-hour volume at least fifty thousand, at least one thousand transactions, and pool age at least twenty-four hours. One failed floor means not eligible.
+
+4
+00:00:50,000 --> 00:01:09,000
+The controls cover agreement, disagreement, unindexed, stale, future-dated and implausible references, plus a low reserve case. Only the synthetic disagreement control changes the class, from eligible to price disputed. That is a mechanics test, not a market result.
+
+5
+00:01:09,000 --> 00:01:27,000
+The paired ablation holds every synthetic input constant except whether the reference is consulted. Exactly one pair changes class: synthetic disagree. The other controls preserve their baseline class, so missing or unusable evidence never becomes an invented zero or confirmation.
+
+6
+00:01:27,000 --> 00:01:43,000
+This MemeFlow own interface shows honest abstention. Missing coverage or identity stays unresolved; it does not become a zero, a recommendation, or a pool pick. The shortlist remains empty when the evidence cannot support a decision.
+
+7
+00:01:43,000 --> 00:02:01,000
+For Solana, the public CLI checks pool and mint identity and can read account owner and decoded data length through public RPC. This own trace combines independent chain evidence with attributed market context. It never signs, submits, or exposes a wallet.
+
+8
+00:02:01,000 --> 00:02:25,000
+The historical real result is separate from those synthetic controls. On December twelve, one WIF Raydium observation was corroborated at zero point zero one seven four zero one percent divergence. Yet the verdict was eligible with and without the reference, and the selected pool stayed unchanged. The predeclared outcome is null delta: the label moved; the decision did not.
+
+9
+00:02:25,000 --> 00:02:42,000
+The final package verifies itself offline. Twenty-four public CLI and integration tests pass: pool floors, coverage, abstentions, identity mismatch and mocked live transport. The one-command demo and captured fallback both exit zero.
+
+10
+00:02:42,000 --> 00:02:58,000
+Run the offline demo, inspect the synthetic labels, and verify the release yourself. MemeFlow claims no LP income, yield, better pool, or real decision improvement. The historical CoinGecko result remains null delta.

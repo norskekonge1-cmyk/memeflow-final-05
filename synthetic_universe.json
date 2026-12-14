@@ -1,0 +1,33 @@
+{
+  "schema": "memeflow.public.synthetic_universe.v1",
+  "label": "SYNTHETIC CONTROL — no CoinGecko/GeckoTerminal observations; not market evidence.",
+  "now_epoch": 1800000000,
+  "expected_addresses": ["11111111111111111111111111111111", "22222222222222222222222222222222", "33333333333333333333333333333333", "0OIl2NNfGqEfwxvnQYfjFwYbFfFdemkRhhFnkzDcTLo", "55555555555555555555555555555555"],
+  "pools": [
+    {
+      "id": "SYN-U-DEEP",
+      "pool": {"address": "11111111111111111111111111111111", "dex": "synthetic-dex", "reserve_in_usd": 200000, "h24_volume_usd": 100000, "h24_transactions": 2000, "base_token_price_usd": 1.0, "pool_age_hours": 100},
+      "cg_observation": {"checked": true, "price_usd": 1.01, "updated_at": 1799999970, "note": null}
+    },
+    {
+      "id": "SYN-U-ACTIVE",
+      "pool": {"address": "22222222222222222222222222222222", "dex": "synthetic-dex", "reserve_in_usd": 150000, "h24_volume_usd": 500000, "h24_transactions": 9000, "base_token_price_usd": 1.0, "pool_age_hours": 100},
+      "cg_observation": {"checked": true, "price_usd": 1.01, "updated_at": 1799999970, "note": null}
+    },
+    {
+      "id": "SYN-U-DORMANT",
+      "pool": {"address": "33333333333333333333333333333333", "dex": "synthetic-dex", "reserve_in_usd": 20000, "h24_volume_usd": 0.0, "h24_transactions": 0, "base_token_price_usd": 1.0, "pool_age_hours": 100},
+      "cg_observation": {"checked": true, "price_usd": 1.01, "updated_at": 1799999970, "note": null}
+    },
+    {
+      "id": "SYN-U-BAD-IDENTITY",
+      "pool": {"address": "0OIl2NNfGqEfwxvnQYfjFwYbFfFdemkRhhFnkzDcTLo", "dex": "synthetic-dex", "reserve_in_usd": 999999, "h24_volume_usd": 900000, "h24_transactions": 9999, "base_token_price_usd": 1.0, "pool_age_hours": 100},
+      "cg_observation": {"checked": true, "price_usd": 1.01, "updated_at": 1799999970, "note": null}
+    },
+    {
+      "id": "SYN-U-MISSING-VOLUME",
+      "pool": {"address": "55555555555555555555555555555555", "dex": "synthetic-dex", "reserve_in_usd": 800000, "h24_volume_usd": null, "h24_transactions": 8000, "base_token_price_usd": 1.0, "pool_age_hours": 100},
+      "cg_observation": {"checked": true, "price_usd": 1.01, "updated_at": 1799999970, "note": null}
+    }
+  ]
+}
